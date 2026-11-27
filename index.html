@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Flowers &amp; Decor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap&subset=cyrillic" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/icons/favicon.ico" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/79cac7db9a.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header id="home">
+        <div class="header__box_shadow"></div>
+
+        <div class="top_bar">
+          <div class="logo"><h3>Flowers <span>&amp;</span> Decor</h3></div>
+
+          <div class="lang" data-lang-switch>
+            <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-menu">
+              <span class="lang__current">EN</span>
+              <i class="fa-solid fa-chevron-down lang__arrow" aria-hidden="true"></i>
+            </button>
+
+            <ul class="lang__menu" id="lang-menu">
+              <li><a href="index.html" lang="en" hreflang="en" aria-current="true">EN</a></li>
+              <li><a href="fr/index.html" lang="fr" hreflang="fr">FR</a></li>
+              <li><a href="de/index.html" lang="de" hreflang="de">DE</a></li>
+              <li><a href="uk/index.html" lang="uk" hreflang="uk">UK</a></li>
+            </ul>
+          </div>
+
+          <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+          </button>
+
+          <nav class="top_bar__navigation" id="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="header__content">
+            <h1>Flowers for every moment</h1>
+            <p>We'll craft a bouquet tailored to your wishes</p>
+            <a class="link_button" href="#contacts">Contact us</a>
+        </div>
+    </header>
+
+    <main>
+      <section id="gallery" class="main_content gallery">
+        <h3 class="section_title">Gallery</h3>
+
+        <div class="gallery__grid" data-initial="4">
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+
+          <div class="gallery__item">
+            <img src="img/images/gallery/item-1.webp" alt="Gallery item" width="740" height="740" loading="lazy">
+          </div>
+        </div>
+
+        <button class="gallery__more" type="button" aria-expanded="false" hidden><i class="fa-solid fa-arrow-down"></i></button>
+      </section>
+
+      <section id="about" class="main_content about">
+        <div class="about__photo">
+          <img src="img/images/about-photo.webp" alt="About photo">
+        </div>
+
+        <div class="about__text">
+          <h3 class="section_title">About</h3>
+
+          <h4>Meet the florist behind Flowers &amp; Decor</h4>
+
+          <p>Hello, I'm Kirsten, and flowers have been my passion for over ten years. Every bouquet I make starts with a conversation: who it's for, what the occasion is and what you have in mind. If you're not sure what to choose, that's perfectly fine. I'll gladly help you pick the right flowers and prepare your order, from a small gift to a full wedding decoration.</p>
+
+          <i>Kirsten, founder and florist</i>
+        </div>
+      </section>
+
+      <section id="faq" class="main_content faq">
+        <h3 class="section_title">FAQ</h3>
+
+        <div class="faq__list">
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+                How far in advance should I order?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+              <div class="faq__answer_inner">
+                <p>For standard bouquets, one day is enough. For events and large compositions, please contact us at least a week ahead.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                Do you deliver?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>Yes, we deliver within Sarreguemines and the surrounding area. Delivery cost depends on the distance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                How long will my flowers stay fresh?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>With proper care, a bouquet stays fresh for 7 to 10 days. Trim the stems at an angle, change the water every two days, and keep the flowers away from direct sunlight and heaters.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                How do I pay for my order?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>We accept card payments and cash on delivery or pickup. For large orders and events, a small prepayment may be required to reserve the flowers.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                Can I order a bouquet for a specific budget?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>Of course. Tell us how much you'd like to spend and the occasion, and we'll put together the best composition for that amount.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                Can I pick up my order in person?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>Yes, you can collect your bouquet at our shop during opening hours. Just let us know the time in advance so it's ready when you arrive.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                Do you create decorations for weddings and events?
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__answer_inner">
+                <p>Yes, we design floral decor for weddings, birthdays and corporate events. Contact us with the date, venue and your ideas, and we'll prepare a custom offer.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+        
+      <section id="contacts" class="main_content contacts">
+        <div class="contact__layout">
+          <form class="contact__form" action="#" method="post">
+            <div class="contact__field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="contact__field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="contact__field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required></textarea>
+            </div>
+
+            <label class="contact__consent">
+              <input type="checkbox" name="consent" required>
+              <span>I acknowledge that my personal data will be processed to handle and respond to my enquiry, as described in the <a href="privacy-policy.html">Privacy Policy</a>.</span>
+            </label>
+
+            <button class="link_button contact__submit" type="submit">Send message</button>
+          </form>
+
+          <div class="contact__info">
+            <h3 class="section_title">Contacts</h3>
+            
+            <ul class="contacts">
+              <li>
+                <a href="https://www.google.com/maps/search/?api=1&query=54+Rue+Poincare+57200+Sarreguemines" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i> 54 Rue Poincare, 57200 Sarreguemines
+                </a>
+              </li>
+              <li><a href="tel:+33000000000"><i class="fa-solid fa-phone" aria-hidden="true"></i> +33000000000</a></li>
+              <li><a href="mailto:flowers-decor@mail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> flowers-decor@mail.com</a></li>
+              <li class="socials">
+                <a href="https://wa.me/33000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+              </li>
+            </ul>
+
+            <ul class="worktime">
+              <li><i class="fa-solid fa-clock" aria-hidden="true"></i> <span class="row_title">Opening hours:</span></li>
+              
+              <div class="hours">
+                <ul class="weekdays">
+                  <li>Monday:</li>
+                  <li>Tuesday:</li>
+                  <li>Wednesday:</li>
+                  <li>Thursday:</li>
+                  <li>Friday:</li>
+                </ul>
+                
+                <ul>
+                  <li>12:00 - 18:00</li>
+                  <li>08:00 - 18:00</li>
+                  <li>08:00 - 13:00</li>
+                  <li>08:00 - 18:00</li>
+                  <li>08:00 - 18:00</li>
+                </ul>
+              </div>
+            </ul>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe
+            class="googlemap"
+            data-src="https://www.google.com/maps?q=54+Rue+Poincare+57200+Sarreguemines&output=embed"
+            title="Map: Flowers & Decor, 54 Rue Poincare, Sarreguemines"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+
+          <div class="map-overlay" id="map-overlay">
+            <p>
+              Google may receive your IP address and other
+              technical information when the map is loaded.
+            </p>
+
+            <button type="button" id="load-map">
+              Load Google Maps
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <ul class="sitemap">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacts">Contacts</a></li>
+      </ul>
+
+      <div class="logo"><h3>Flowers <span>&amp;</span> Decor</h3></div>
+
+      <div class="main_info">
+        <ul class="contacts">
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=54+Rue+Poincare+57200+Sarreguemines" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i> 54 Rue Poincare, 57200 Sarreguemines
+            </a>
+          </li>
+          <li><a href="tel:+33000000000"><i class="fa-solid fa-phone" aria-hidden="true"></i> +33000000000</a></li>
+          <li><a href="mailto:flowers-decor@mail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> flowers-decor@mail.com</a></li>
+          <li class="socials">
+            <a href="https://wa.me/33000000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </li>
+        </ul>
+
+        <ul class="worktime">
+          <li><i class="fa-solid fa-clock" aria-hidden="true"></i> <span class="row_title">Opening hours:</span></li>
+          
+          <div class="hours">
+            <ul class="weekdays">
+              <li>Monday:</li>
+              <li>Tuesday:</li>
+              <li>Wednesday:</li>
+              <li>Thursday:</li>
+              <li>Friday:</li>
+            </ul>
+            
+            <ul>
+              <li>12:00 - 18:00</li>
+              <li>08:00 - 18:00</li>
+              <li>08:00 - 13:00</li>
+              <li>08:00 - 18:00</li>
+              <li>08:00 - 18:00</li>
+            </ul>
+          </div>
+        </ul>
+
+        <ul class="legal">
+          <li><span class="row_title">Legal</span></li>
+          <li><a href="legal-notice.html">Legal Notice & Consumer Mediator</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="cookie-policy.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="copyright">
+        <h4>Flowers &amp; Decor &copy; 2026</h4> - <p>All rights reserved</p>
+      </div>
+    </footer>
+
+    <!-- <script src="js/page_refresher.js"></script> -->
+    <script src="js/top_bar.js"></script>
+    <script src="js/lang_selector.js"></script>
+    <script src="js/top_main_menu.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/faq_list.js"></script>
+    <script src="js/googlemap.js"></script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
